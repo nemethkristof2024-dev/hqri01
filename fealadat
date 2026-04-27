@@ -1,0 +1,37 @@
+import random
+
+# Lista létrehozása
+szamok = []
+
+# 10 darab véletlen szám 1 és 100 között
+for i in range(10):
+    szam = random.randint(1, 100)
+    szamok.append(szam)
+
+print("A számok:", szamok)
+
+# Összeg
+osszeg = 0
+for szam in szamok:
+    osszeg = osszeg + szam
+
+# Szorzat
+szorzat = 1
+for szam in szamok:
+    szorzat = szorzat * szam
+
+# Kivonás (egymás után)
+kivonas = szamok[0]
+for i in range(1, 10):
+    kivonas = kivonas - szamok[i]
+
+# Osztás (egymás után)
+osztas = szamok[0]
+for i in range(1, 10):
+    osztas = osztas / szamok[i]
+
+# Eredmények kiírása
+print("Összeg:", osszeg)
+print("Szorzat:", szorzat)
+print("Kivonás eredménye:", kivonas)
+print("Osztás eredménye:", osztas)
